@@ -1,0 +1,554 @@
+{
+  "launch": "2026-12-04",
+  "days": {
+    "2026-12-04": [
+      "neighborhoods",
+      "grocery-stores",
+      "hikes",
+      "peaks",
+      "bridges",
+      "parks",
+      "metro-cities"
+    ],
+    "2026-12-05": [
+      "nicknames",
+      "mayors",
+      "coast-towns",
+      "streets",
+      "sports-teams",
+      "fish",
+      "blazers"
+    ],
+    "2026-12-06": [
+      "bridges",
+      "metro-cities",
+      "peaks",
+      "parks",
+      "hikes",
+      "grocery-stores",
+      "neighborhoods"
+    ],
+    "2026-12-07": [
+      "streets",
+      "mayors",
+      "blazers",
+      "nicknames",
+      "fish",
+      "coast-towns",
+      "sports-teams"
+    ],
+    "2026-12-08": [
+      "hikes",
+      "neighborhoods",
+      "bridges",
+      "peaks",
+      "parks",
+      "metro-cities",
+      "grocery-stores"
+    ],
+    "2026-12-09": [
+      "coast-towns",
+      "blazers",
+      "nicknames",
+      "fish",
+      "mayors",
+      "streets",
+      "sports-teams"
+    ],
+    "2026-12-10": [
+      "metro-cities",
+      "peaks",
+      "grocery-stores",
+      "parks",
+      "hikes",
+      "bridges",
+      "neighborhoods"
+    ],
+    "2026-12-11": [
+      "streets",
+      "coast-towns",
+      "mayors",
+      "fish",
+      "nicknames",
+      "sports-teams",
+      "blazers"
+    ],
+    "2026-12-12": [
+      "neighborhoods",
+      "hikes",
+      "bridges",
+      "grocery-stores",
+      "peaks",
+      "metro-cities",
+      "parks"
+    ],
+    "2026-12-13": [
+      "sports-teams",
+      "blazers",
+      "coast-towns",
+      "nicknames",
+      "streets",
+      "fish",
+      "mayors"
+    ],
+    "2026-12-14": [
+      "metro-cities",
+      "neighborhoods",
+      "bridges",
+      "peaks",
+      "parks",
+      "hikes",
+      "grocery-stores"
+    ],
+    "2026-12-15": [
+      "fish",
+      "blazers",
+      "nicknames",
+      "mayors",
+      "streets",
+      "sports-teams",
+      "coast-towns"
+    ],
+    "2026-12-16": [
+      "neighborhoods",
+      "peaks",
+      "bridges",
+      "hikes",
+      "metro-cities",
+      "grocery-stores",
+      "parks"
+    ],
+    "2026-12-17": [
+      "nicknames",
+      "blazers",
+      "fish",
+      "streets",
+      "coast-towns",
+      "sports-teams",
+      "mayors"
+    ],
+    "2026-12-18": [
+      "hikes",
+      "parks",
+      "neighborhoods",
+      "metro-cities",
+      "peaks",
+      "grocery-stores",
+      "bridges"
+    ],
+    "2026-12-19": [
+      "streets",
+      "blazers",
+      "sports-teams",
+      "coast-towns",
+      "nicknames",
+      "fish",
+      "mayors"
+    ],
+    "2026-12-20": [
+      "bridges",
+      "neighborhoods",
+      "metro-cities",
+      "parks",
+      "grocery-stores",
+      "peaks",
+      "hikes"
+    ],
+    "2026-12-21": [
+      "streets",
+      "mayors",
+      "blazers",
+      "sports-teams",
+      "fish",
+      "nicknames",
+      "coast-towns"
+    ],
+    "2026-12-22": [
+      "neighborhoods",
+      "hikes",
+      "grocery-stores",
+      "peaks",
+      "metro-cities",
+      "bridges",
+      "parks"
+    ],
+    "2026-12-23": [
+      "fish",
+      "streets",
+      "sports-teams",
+      "nicknames",
+      "mayors",
+      "coast-towns",
+      "blazers"
+    ],
+    "2026-12-24": [
+      "bridges",
+      "neighborhoods",
+      "metro-cities",
+      "parks",
+      "grocery-stores",
+      "hikes",
+      "peaks"
+    ],
+    "2026-12-25": [
+      "mayors",
+      "nicknames",
+      "blazers",
+      "fish",
+      "streets",
+      "coast-towns",
+      "sports-teams"
+    ],
+    "2026-12-26": [
+      "metro-cities",
+      "parks",
+      "neighborhoods",
+      "peaks",
+      "grocery-stores",
+      "hikes",
+      "bridges"
+    ],
+    "2026-12-27": [
+      "blazers",
+      "coast-towns",
+      "nicknames",
+      "mayors",
+      "streets",
+      "sports-teams",
+      "fish"
+    ],
+    "2026-12-28": [
+      "grocery-stores",
+      "neighborhoods",
+      "bridges",
+      "hikes",
+      "parks",
+      "metro-cities",
+      "peaks"
+    ],
+    "2026-12-29": [
+      "coast-towns",
+      "blazers",
+      "fish",
+      "streets",
+      "sports-teams",
+      "mayors",
+      "nicknames"
+    ],
+    "2026-12-30": [
+      "metro-cities",
+      "peaks",
+      "bridges",
+      "parks",
+      "grocery-stores",
+      "hikes",
+      "neighborhoods"
+    ],
+    "2026-12-31": [
+      "streets",
+      "fish",
+      "sports-teams",
+      "mayors",
+      "nicknames",
+      "blazers",
+      "coast-towns"
+    ],
+    "2027-01-01": [
+      "neighborhoods",
+      "peaks",
+      "hikes",
+      "grocery-stores",
+      "parks",
+      "bridges",
+      "metro-cities"
+    ],
+    "2027-01-02": [
+      "sports-teams",
+      "coast-towns",
+      "blazers",
+      "mayors",
+      "streets",
+      "nicknames",
+      "fish"
+    ],
+    "2027-01-03": [
+      "hikes",
+      "metro-cities",
+      "peaks",
+      "parks",
+      "neighborhoods",
+      "grocery-stores",
+      "bridges"
+    ],
+    "2027-01-04": [
+      "nicknames",
+      "sports-teams",
+      "coast-towns",
+      "streets",
+      "fish",
+      "mayors",
+      "blazers"
+    ],
+    "2027-01-05": [
+      "metro-cities",
+      "hikes",
+      "grocery-stores",
+      "parks",
+      "peaks",
+      "bridges",
+      "neighborhoods"
+    ],
+    "2027-01-06": [
+      "fish",
+      "streets",
+      "nicknames",
+      "blazers",
+      "mayors",
+      "coast-towns",
+      "sports-teams"
+    ],
+    "2027-01-07": [
+      "grocery-stores",
+      "parks",
+      "neighborhoods",
+      "peaks",
+      "metro-cities",
+      "hikes",
+      "bridges"
+    ],
+    "2027-01-08": [
+      "mayors",
+      "streets",
+      "sports-teams",
+      "nicknames",
+      "coast-towns",
+      "fish",
+      "blazers"
+    ],
+    "2027-01-09": [
+      "neighborhoods",
+      "bridges",
+      "peaks",
+      "grocery-stores",
+      "hikes",
+      "parks",
+      "metro-cities"
+    ],
+    "2027-01-10": [
+      "mayors",
+      "streets",
+      "fish",
+      "sports-teams",
+      "coast-towns",
+      "blazers",
+      "nicknames"
+    ],
+    "2027-01-11": [
+      "grocery-stores",
+      "peaks",
+      "hikes",
+      "metro-cities",
+      "bridges",
+      "neighborhoods",
+      "parks"
+    ],
+    "2027-01-12": [
+      "coast-towns",
+      "mayors",
+      "streets",
+      "sports-teams",
+      "nicknames",
+      "blazers",
+      "fish"
+    ],
+    "2027-01-13": [
+      "peaks",
+      "grocery-stores",
+      "metro-cities",
+      "neighborhoods",
+      "bridges",
+      "parks",
+      "hikes"
+    ],
+    "2027-01-14": [
+      "blazers",
+      "fish",
+      "coast-towns",
+      "mayors",
+      "nicknames",
+      "streets",
+      "sports-teams"
+    ],
+    "2027-01-15": [
+      "bridges",
+      "peaks",
+      "metro-cities",
+      "hikes",
+      "neighborhoods",
+      "grocery-stores",
+      "parks"
+    ],
+    "2027-01-16": [
+      "nicknames",
+      "mayors",
+      "blazers",
+      "sports-teams",
+      "fish",
+      "streets",
+      "coast-towns"
+    ],
+    "2027-01-17": [
+      "hikes",
+      "parks",
+      "metro-cities",
+      "peaks",
+      "neighborhoods",
+      "grocery-stores",
+      "bridges"
+    ],
+    "2027-01-18": [
+      "blazers",
+      "nicknames",
+      "coast-towns",
+      "fish",
+      "mayors",
+      "streets",
+      "sports-teams"
+    ],
+    "2027-01-19": [
+      "neighborhoods",
+      "parks",
+      "metro-cities",
+      "grocery-stores",
+      "peaks",
+      "bridges",
+      "hikes"
+    ],
+    "2027-01-20": [
+      "blazers",
+      "mayors",
+      "coast-towns",
+      "sports-teams",
+      "nicknames",
+      "fish",
+      "streets"
+    ],
+    "2027-01-21": [
+      "parks",
+      "bridges",
+      "hikes",
+      "metro-cities",
+      "grocery-stores",
+      "neighborhoods",
+      "peaks"
+    ],
+    "2027-01-22": [
+      "streets",
+      "fish",
+      "sports-teams",
+      "nicknames",
+      "blazers",
+      "mayors",
+      "coast-towns"
+    ],
+    "2027-01-23": [
+      "hikes",
+      "metro-cities",
+      "bridges",
+      "parks",
+      "neighborhoods",
+      "grocery-stores",
+      "peaks"
+    ],
+    "2027-01-24": [
+      "blazers",
+      "nicknames",
+      "sports-teams",
+      "mayors",
+      "fish",
+      "coast-towns",
+      "streets"
+    ],
+    "2027-01-25": [
+      "bridges",
+      "hikes",
+      "peaks",
+      "parks",
+      "grocery-stores",
+      "neighborhoods",
+      "metro-cities"
+    ],
+    "2027-01-26": [
+      "mayors",
+      "nicknames",
+      "coast-towns",
+      "blazers",
+      "fish",
+      "sports-teams",
+      "streets"
+    ],
+    "2027-01-27": [
+      "bridges",
+      "parks",
+      "hikes",
+      "neighborhoods",
+      "peaks",
+      "metro-cities",
+      "grocery-stores"
+    ],
+    "2027-01-28": [
+      "streets",
+      "coast-towns",
+      "fish",
+      "nicknames",
+      "mayors",
+      "sports-teams",
+      "blazers"
+    ],
+    "2027-01-29": [
+      "grocery-stores",
+      "peaks",
+      "metro-cities",
+      "neighborhoods",
+      "hikes",
+      "parks",
+      "bridges"
+    ],
+    "2027-01-30": [
+      "blazers",
+      "coast-towns",
+      "nicknames",
+      "streets",
+      "sports-teams",
+      "mayors",
+      "fish"
+    ],
+    "2027-01-31": [
+      "bridges",
+      "peaks",
+      "parks",
+      "metro-cities",
+      "neighborhoods",
+      "grocery-stores",
+      "hikes"
+    ],
+    "2027-02-01": [
+      "streets",
+      "blazers",
+      "mayors",
+      "nicknames",
+      "coast-towns",
+      "fish",
+      "sports-teams"
+    ],
+    "2027-02-02": [
+      "peaks",
+      "parks",
+      "hikes",
+      "bridges",
+      "grocery-stores",
+      "neighborhoods",
+      "metro-cities"
+    ]
+  }
+}

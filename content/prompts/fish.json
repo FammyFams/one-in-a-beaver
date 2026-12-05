@@ -1,0 +1,74 @@
+{
+  "id": "fish",
+  "prompt": "Name a fish found in Oregon",
+  "status": "ready",
+  "strip": ["fish"],
+  "tiers": {
+    "tourist": [
+      "Salmon",
+      "Trout",
+      "Chinook Salmon | Chinook | King Salmon",
+      "Bass"
+    ],
+    "transplant": [
+      "Steelhead",
+      "Coho Salmon | Coho | Silver Salmon",
+      "White Sturgeon | Sturgeon",
+      "Pacific Halibut | Halibut",
+      "Rainbow Trout | Rainbow",
+      "Albacore Tuna | Albacore | Tuna",
+      "Largemouth Bass | Largemouth",
+      "Smallmouth Bass | Smallmouth"
+    ],
+    "local": [
+      "Sockeye Salmon | Sockeye | Red Salmon",
+      "Lingcod",
+      "Rockfish | Black Rockfish",
+      "Walleye",
+      "American Shad | Shad",
+      "Kokanee",
+      "Cutthroat Trout | Cutthroat",
+      "Channel Catfish | Catfish",
+      "Yellow Perch | Perch",
+      "Crappie",
+      "Bluegill",
+      "Common Carp | Carp",
+      "Eulachon | Smelt | Columbia River Smelt | Candlefish"
+    ],
+    "oldtimer": [
+      "Chum Salmon | Chum | Dog Salmon",
+      "Bull Trout",
+      "Brown Trout",
+      "Brook Trout",
+      "Pacific Lamprey | Lamprey",
+      "Cabezon",
+      "Northern Pikeminnow | Pikeminnow",
+      "Sablefish | Black Cod",
+      "Redtail Surfperch | Surfperch",
+      "Starry Flounder | Flounder",
+      "Northern Anchovy | Anchovy",
+      "Pacific Sardine | Sardine",
+      "Green Sturgeon",
+      "Mountain Whitefish | Whitefish",
+      "Sculpin",
+      "Kelp Greenling | Greenling",
+      "Brown Bullhead | Bullhead"
+    ],
+    "beaver": [
+      "Oregon Chub",
+      "Borax Lake Chub",
+      "Peamouth",
+      "Redband Trout | Redband",
+      "Lahontan Cutthroat Trout | Lahontan Cutthroat",
+      "Wolf Eel",
+      "Ocean Sunfish | Mola Mola | Mola",
+      "Sand Sole",
+      "Lost River Sucker",
+      "Warner Sucker",
+      "Pacific Hake | Hake | Whiting",
+      "Pacific Herring | Herring",
+      "Speckled Dace | Dace",
+      "Threespine Stickleback | Stickleback"
+    ]
+  }
+}

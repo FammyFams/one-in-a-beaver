@@ -1,0 +1,59 @@
+---
+import type { GetStaticPaths } from 'astro';
+import Base from '../../layouts/Base.astro';
+import { archiveDates, banksForDate, getContent } from '../../lib/content.ts';
+import { formatLongDate } from '../../lib/dates.ts';
+import { TIERS } from '../../lib/tiers.ts';
+import { url } from '../../lib/paths.ts';
+
+export const getStaticPaths = (() => {
+  const dates = archiveDates(getContent()); // newest first
+  return dates.map((date, i) => ({
+    params: { date },
+    props: { newer: dates[i - 1] ?? null, older: dates[i + 1] ?? null },
+  }));
+}) satisfies GetStaticPaths;
+
+const { date } = Astro.params as { date: string };
+const { newer, older } = Astro.props as { newer: string | null; older: string | null };
+const banks = banksForDate(getContent(), date) ?? [];
+const pretty = `${formatLongDate(date)}, ${date.slice(0, 4)}`;
+const tiersRareFirst = [...TIERS].reverse();
+---
+
+<Base
+  title={`Answers for ${pretty}: One in a Beaver`}
+  description={`Every accepted answer for ${pretty}: ${banks.map((b) => b.prompt).join('; ')}.`}
+  current="archive"
+>
+  <h1 class="page-title">{pretty}</h1>
+  <p class="lede">The seven prompts from this day and every answer they accepted, rarest first.</p>
+
+  {
+    banks.map((bank, i) => (
+      <section class="answer-key" aria-labelledby={`p${i}`}>
+        <h2 id={`p${i}`}>{bank.prompt}</h2>
+        {tiersRareFirst.map((t) => {
+          const list = bank.answers.filter((a) => a.tier === t.level);
+          return list.length ? (
+            <div class="tier-group">
+              <span class="chip" data-tier={t.level}>
+                {t.name}, {t.points} points
+              </span>
+              <ul>
+                {list.map((a) => (
+                  <li>{a.name}</li>
+                ))}
+              </ul>
+            </div>
+          ) : null;
+        })}
+      </section>
+    ))
+  }
+
+  <nav class="pager" aria-label="Other days">
+    {older ? <a href={url(`archive/${older}/`)}>Earlier day: {formatLongDate(older)}</a> : <span />}
+    {newer ? <a href={url(`archive/${newer}/`)}>Later day: {formatLongDate(newer)}</a> : <a href={url()}>Play today's game</a>}
+  </nav>
+</Base>

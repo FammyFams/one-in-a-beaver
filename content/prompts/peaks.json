@@ -1,0 +1,47 @@
+{
+  "id": "peaks",
+  "prompt": "Name a mountain or butte within 50 miles of Portland",
+  "status": "ready",
+  "strip": ["mount", "mountain", "mountains", "butte", "peak"],
+  "note": "Mount Hood and Mount St. Helens are each about 50 miles out. Adams, Jefferson and Rainier are farther, so they aren't accepted.",
+  "tiers": {
+    "tourist": [
+      "Mount Hood | Wy'east",
+      "Mount St. Helens | Mount Saint Helens"
+    ],
+    "transplant": [
+      "Mount Tabor",
+      "Rocky Butte",
+      "Powell Butte",
+      "Council Crest"
+    ],
+    "local": [
+      "Larch Mountain",
+      "Silver Star Mountain | Silver Star",
+      "Mount Scott",
+      "Kelly Butte",
+      "Beacon Rock"
+    ],
+    "oldtimer": [
+      "Mount Sylvania",
+      "Mount Talbert",
+      "Gresham Butte",
+      "Hamilton Mountain",
+      "Bald Peak",
+      "Chehalem Mountains",
+      "Tualatin Mountains | West Hills",
+      "Grant Butte",
+      "Nesmith Point"
+    ],
+    "beaver": [
+      "Pete's Mountain",
+      "Bull Mountain",
+      "Cooper Mountain",
+      "Hogan Butte",
+      "Jenne Butte",
+      "Prune Hill",
+      "Zigzag Mountain",
+      "Tom, Dick and Harry Mountain"
+    ]
+  }
+}

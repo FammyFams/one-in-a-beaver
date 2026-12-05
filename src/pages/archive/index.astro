@@ -1,0 +1,34 @@
+---
+import Base from '../../layouts/Base.astro';
+import { archiveDates, banksForDate, getContent } from '../../lib/content.ts';
+import { formatLongDate } from '../../lib/dates.ts';
+import { url } from '../../lib/paths.ts';
+
+const content = getContent();
+const days = archiveDates(content).map((date) => ({ date, banks: banksForDate(content, date) ?? [] }));
+---
+
+<Base
+  title="Past days: One in a Beaver"
+  description="Every past day of One in a Beaver, with the prompts and the full answer list for each, sorted from common to rare."
+  current="archive"
+>
+  <h1 class="page-title">Past days</h1>
+  <p class="lede">Each day's prompts and every accepted answer, sorted from Tourist to One in a Beaver. Today's answers show up here after midnight Pacific time.</p>
+  {
+    days.length === 0 ? (
+      <p class="empty">
+        Nothing here yet. The first day goes into the archive after midnight. <a href={url()}>Play today's game</a>.
+      </p>
+    ) : (
+      <ul class="archive-list">
+        {days.map(({ date, banks }) => (
+          <li>
+            <a href={url(`archive/${date}/`)}>{formatLongDate(date)}, {date.slice(0, 4)}</a>
+            <p>{banks.map((b) => b.prompt).join('. ')}.</p>
+          </li>
+        ))}
+      </ul>
+    )
+  }
+</Base>

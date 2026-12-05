@@ -1,0 +1,41 @@
+{
+  "id": "mayors",
+  "prompt": "Name a mayor of Portland, past or present",
+  "status": "ready",
+  "strip": ["mayor"],
+  "tiers": {
+    "tourist": [
+      "Ted Wheeler | Wheeler",
+      "Keith Wilson | Wilson"
+    ],
+    "transplant": [
+      "Sam Adams | Adams",
+      "Charlie Hales | Hales",
+      "Vera Katz | Katz"
+    ],
+    "local": [
+      "Bud Clark | Clark | John Elwood Clark",
+      "Tom Potter | Potter",
+      "Neil Goldschmidt | Goldschmidt"
+    ],
+    "oldtimer": [
+      "Frank Ivancie | Ivancie",
+      "Connie McCready | McCready",
+      "Terry Schrunk | Schrunk",
+      "Dorothy McCullough Lee | Dorothy Lee | McCullough Lee"
+    ],
+    "beaver": [
+      "Fred Peterson | Peterson | Fred L. Peterson",
+      "Earl Riley | Riley",
+      "Joseph Carson | Joe Carson | Carson",
+      "George Luis Baker | George Baker | Baker",
+      "H. Russell Albee | Russell Albee | Albee",
+      "Allen Rushlight | Rushlight",
+      "Joseph Simon | Simon",
+      "Harry Lane | Lane",
+      "George H. Williams | George Williams | Williams",
+      "William S. Ladd | William Ladd | Ladd",
+      "Hugh O'Bryant | O'Bryant"
+    ]
+  }
+}

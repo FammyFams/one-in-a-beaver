@@ -1,0 +1,13 @@
+// Cloudflare Workers static assets: serves the built site in dist/ at oneinabeaver.io.
+// No server code runs; this only tells Cloudflare where the files are.
+{
+  "name": "one-in-a-beaver",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  },
+  // www.oneinabeaver.io should redirect here: add a Cloudflare redirect rule (see README).
+  "routes": [{ "pattern": "oneinabeaver.io", "custom_domain": true }]
+}

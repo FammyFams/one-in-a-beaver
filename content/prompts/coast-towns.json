@@ -1,0 +1,56 @@
+{
+  "id": "coast-towns",
+  "prompt": "Name a town on the Oregon Coast",
+  "status": "ready",
+  "strip": [],
+  "tiers": {
+    "tourist": [
+      "Cannon Beach",
+      "Seaside",
+      "Astoria",
+      "Lincoln City",
+      "Newport"
+    ],
+    "transplant": [
+      "Florence",
+      "Tillamook",
+      "Coos Bay",
+      "Manzanita",
+      "Depoe Bay",
+      "Pacific City"
+    ],
+    "local": [
+      "Yachats",
+      "Bandon",
+      "Brookings",
+      "Gold Beach",
+      "Rockaway Beach | Rockaway",
+      "Gearhart",
+      "Waldport",
+      "Warrenton"
+    ],
+    "oldtimer": [
+      "North Bend",
+      "Reedsport",
+      "Port Orford",
+      "Garibaldi",
+      "Neskowin",
+      "Oceanside",
+      "Nehalem",
+      "Wheeler",
+      "Bay City"
+    ],
+    "beaver": [
+      "Netarts",
+      "Arch Cape",
+      "Tolovana Park",
+      "Otter Rock",
+      "Seal Rock",
+      "Winchester Bay",
+      "Lakeside",
+      "Charleston",
+      "Hammond",
+      "Gleneden Beach"
+    ]
+  }
+}

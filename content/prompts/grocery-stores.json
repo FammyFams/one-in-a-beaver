@@ -1,0 +1,46 @@
+{
+  "id": "grocery-stores",
+  "prompt": "Name a grocery store in Portland",
+  "status": "ready",
+  "strip": ["market", "markets", "grocery", "supermarket", "store"],
+  "note": "Includes stores that have closed.",
+  "tiers": {
+    "tourist": [
+      "Fred Meyer | Freddy's | Freddies | Fred Meyers",
+      "Safeway",
+      "New Seasons Market | New Seasons",
+      "Trader Joe's | TJ's"
+    ],
+    "transplant": [
+      "WinCo Foods | WinCo",
+      "Whole Foods Market | Whole Foods",
+      "Costco",
+      "Grocery Outlet | Grocery Outlet Bargain Market",
+      "QFC | Quality Food Centers",
+      "Market of Choice"
+    ],
+    "local": [
+      "Albertsons",
+      "Zupan's Markets | Zupan's",
+      "H Mart | Hmart",
+      "Uwajimaya",
+      "Natural Grocers",
+      "Lamb's Markets | Lamb's Thriftway | Lamb's"
+    ],
+    "oldtimer": [
+      "People's Food Co-op | People's Co-op",
+      "Alberta Cooperative Grocery | Alberta Co-op",
+      "Barbur World Foods | Barbur Foods",
+      "Food Front",
+      "Cash & Carry | Smart Foodservice",
+      "Sheridan Fruit Company | Sheridan Fruit",
+      "Fubonn Supermarket | Fubonn"
+    ],
+    "beaver": [
+      "Green Zebra Grocery | Green Zebra",
+      "Pastaworks",
+      "Hong Phat Food Center | Hong Phat",
+      "Beaumont Market"
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "_example": {
+    "name": "Business name",
+    "url": "https://example.com",
+    "message": "One short line shown under today's results. Keys are dates like 2026-12-20; this example entry is ignored."
+  }
+}

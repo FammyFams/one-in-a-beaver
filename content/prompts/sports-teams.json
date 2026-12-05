@@ -1,0 +1,40 @@
+{
+  "id": "sports-teams",
+  "prompt": "Name a Portland sports team, past or present",
+  "status": "ready",
+  "strip": ["portland"],
+  "tiers": {
+    "tourist": [
+      "Portland Trail Blazers | Trail Blazers | Blazers",
+      "Portland Timbers | Timbers"
+    ],
+    "transplant": [
+      "Portland Thorns | Thorns | Thorns FC",
+      "Portland Winterhawks | Winterhawks"
+    ],
+    "local": [
+      "Portland Pickles | Pickles",
+      "Hillsboro Hops | Hops",
+      "Portland Fire | Fire",
+      "Portland Pilots | Pilots",
+      "Portland State Vikings | Vikings | PSU Vikings"
+    ],
+    "oldtimer": [
+      "Portland Beavers | Beavers",
+      "Rose City Rollers | Rollers",
+      "Timbers 2 | T2 | Portland Timbers 2",
+      "Portland Mavericks | Mavericks",
+      "Portland LumberJax | LumberJax",
+      "Portland Thunder | Thunder",
+      "Portland Steel | Steel"
+    ],
+    "beaver": [
+      "Portland Breakers | Breakers",
+      "Portland Storm | Storm",
+      "Portland Buckaroos | Buckaroos",
+      "Portland Rosebuds | Rosebuds",
+      "Portland Forest Dragons | Forest Dragons",
+      "Portland Power | Power"
+    ]
+  }
+}

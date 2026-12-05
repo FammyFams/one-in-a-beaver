@@ -1,0 +1,81 @@
+{
+  "id": "metro-cities",
+  "prompt": "Name a city or town in the Portland metro area",
+  "status": "ready",
+  "strip": [],
+  "note": "Uses the Portland metro area as the Census defines it: Multnomah, Washington, Clackamas, Columbia and Yamhill counties in Oregon, plus Clark and Skamania counties in Washington. Portland itself isn't accepted.",
+  "tiers": {
+    "tourist": [
+      "Beaverton",
+      "Gresham",
+      "Hillsboro",
+      "Lake Oswego",
+      "Vancouver"
+    ],
+    "transplant": [
+      "Tigard",
+      "Tualatin",
+      "Milwaukie",
+      "Oregon City",
+      "West Linn",
+      "Happy Valley",
+      "Wilsonville",
+      "Troutdale",
+      "Camas"
+    ],
+    "local": [
+      "Sherwood",
+      "Forest Grove",
+      "Gladstone",
+      "Fairview",
+      "Washougal",
+      "Battle Ground",
+      "Ridgefield",
+      "Canby",
+      "Sandy",
+      "Scappoose",
+      "Clackamas",
+      "Aloha",
+      "Cornelius",
+      "St. Helens",
+      "Newberg"
+    ],
+    "oldtimer": [
+      "Wood Village",
+      "King City",
+      "Durham",
+      "Boring",
+      "Damascus",
+      "Estacada",
+      "North Plains",
+      "Banks",
+      "Gaston",
+      "La Center",
+      "Cedar Mill",
+      "Bethany",
+      "Oak Grove",
+      "Beavercreek",
+      "Corbett",
+      "Molalla",
+      "McMinnville"
+    ],
+    "beaver": [
+      "Maywood Park",
+      "Johnson City",
+      "Rivergrove",
+      "Yacolt",
+      "Amboy",
+      "Barlow",
+      "Dayton",
+      "Lafayette",
+      "Carlton",
+      "Yamhill",
+      "Vernonia",
+      "Columbia City",
+      "Prescott",
+      "Rainier",
+      "Stevenson",
+      "North Bonneville"
+    ]
+  }
+}

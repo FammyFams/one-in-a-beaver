@@ -1,0 +1,18 @@
+---
+import Base from '../layouts/Base.astro';
+import Game from '../components/Game.tsx';
+import { url } from '../lib/paths.ts';
+
+const shareUrl = new URL(url(), Astro.site).href;
+---
+
+<Base
+  title="One in a Beaver: a daily Portland answer game"
+  description="Seven Portland prompts a day, 25 seconds each. Name a bridge, a mayor, a neighborhood. The rarer your answer, the more it scores."
+  current="play"
+>
+  <Game client:load shareUrl={shareUrl} />
+  <noscript>
+    <p class="lede">The game needs JavaScript to run the timer and check answers. You can still <a href={url('archive/')}>browse past days</a>.</p>
+  </noscript>
+</Base>

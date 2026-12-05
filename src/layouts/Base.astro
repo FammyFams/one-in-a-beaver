@@ -1,0 +1,86 @@
+---
+import '@fontsource/zilla-slab/latin-600.css';
+import '@fontsource/zilla-slab/latin-700.css';
+import '@fontsource-variable/atkinson-hyperlegible-next';
+import '../styles/global.css';
+import '../styles/game.css';
+import LogSlice from '../components/LogSlice.tsx';
+import { url } from '../lib/paths.ts';
+import { adsenseClient } from '../lib/ads.ts';
+
+interface Props {
+  title: string;
+  description: string;
+  current?: 'play' | 'how' | 'archive' | 'privacy';
+  noindex?: boolean;
+}
+
+const { title, description, current, noindex = false } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const ogImage = new URL(url('og.png'), Astro.site);
+const ads = adsenseClient();
+const logo = [5, 4, 3, 2, 3, 1, 2];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href={url('favicon.svg')} type="image/svg+xml" />
+    <link rel="sitemap" href={url('sitemap-index.xml')} />
+    <meta name="theme-color" content="#e3e8e2" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="One in a Beaver" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta name="twitter:card" content="summary_large_image" />
+    {noindex && <meta name="robots" content="noindex" />}
+    {
+      ads && (
+        <script
+          is:inline
+          async
+          src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ads}`}
+          crossorigin="anonymous"
+        />
+      )
+    }
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-head">
+      <a class="brand" href={url()}>
+        <LogSlice rings={logo} label="" />
+        <span>One in a Beaver</span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href={url('how-to-play/')} aria-current={current === 'how' ? 'page' : undefined}>How to play</a>
+        <a href={url('archive/')} aria-current={current === 'archive' ? 'page' : undefined}>Archive</a>
+      </nav>
+    </header>
+    <div class="board">
+    <main id="main">
+      <slot />
+    </main>
+    <footer class="site-foot">
+      <div class="site-foot-inner">
+        <p>A daily Portland answer game. Fan-made, and not connected to Oregon State University.</p>
+        <nav aria-label="Footer">
+          <a href={url('how-to-play/')}>How to play</a>
+          <a href={url('archive/')}>Archive</a>
+          <a href={url('privacy/')}>Privacy</a>
+          <a href="https://github.com/FammyFams/one-in-a-beaver/issues" rel="noopener">Report a wrong answer</a>
+        </nav>
+      </div>
+    </footer>
+    </div>
+    <div class="scene" aria-hidden="true"></div>
+  </body>
+</html>

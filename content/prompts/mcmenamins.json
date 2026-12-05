@@ -1,0 +1,62 @@
+{
+  "id": "mcmenamins",
+  "prompt": "Name a McMenamins location",
+  "status": "draft",
+  "strip": ["mcmenamins", "mcmenamin", "pub"],
+  "note": "Draft: check the current location list before marking ready.",
+  "tiers": {
+    "tourist": [
+      "Edgefield",
+      "Kennedy School",
+      "Crystal Ballroom"
+    ],
+    "transplant": [
+      "Bagdad Theater | Bagdad",
+      "Grand Lodge",
+      "Hotel Oregon",
+      "Crystal Hotel",
+      "Mission Theater",
+      "Ringlers Pub | Ringlers",
+      "Old St. Francis School | Old Saint Francis"
+    ],
+    "local": [
+      "White Eagle Saloon | White Eagle",
+      "Gearhart Hotel | Sand Trap",
+      "Kalama Harbor Lodge",
+      "Anderson School",
+      "Elks Temple",
+      "Olympic Club",
+      "Cornelius Pass Roadhouse",
+      "St. Johns Theater | St. Johns Pub",
+      "Barley Mill Pub | Barley Mill",
+      "Chapel Pub",
+      "Back Stage Bar"
+    ],
+    "oldtimer": [
+      "Ringlers Annex",
+      "Market Street Pub",
+      "Blue Moon Tavern",
+      "Rams Head",
+      "Fulton Pub",
+      "Hillsdale Brewery",
+      "Al's Den",
+      "Lola's Room",
+      "Thompson Brewery",
+      "North Bank",
+      "High Street"
+    ],
+    "beaver": [
+      "Sunnyside Pub",
+      "Oak Hills Brewpub",
+      "Murray & Allen",
+      "Raleigh Hills Pub",
+      "Six Arms",
+      "Highland Pub",
+      "Rock Creek Tavern",
+      "Spar Cafe",
+      "Lighthouse Brewpub",
+      "Mill Creek",
+      "Queen Anne"
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+---
+import Base from '../layouts/Base.astro';
+import { TIERS } from '../lib/tiers.ts';
+import { PROMPTS_PER_DAY, SECONDS_PER_PROMPT } from '../lib/config.ts';
+import { MAX_SCORE } from '../lib/share.ts';
+import { url } from '../lib/paths.ts';
+---
+
+<Base
+  title="How to play: One in a Beaver"
+  description="How One in a Beaver works: seven Portland prompts a day, 25 seconds each, and points for how rare your answer is."
+  current="how"
+>
+  <h1 class="page-title">How to play</h1>
+  <div class="prose">
+    <p class="lede">
+      Every day at midnight Pacific time there are {PROMPTS_PER_DAY} new prompts about Portland and Oregon, like “Name a bridge in
+      Portland”. Name something that fits before the timer runs out. Common answers are worth a little. Answers almost nobody
+      thinks of are worth a lot.
+    </p>
+
+    <h2>The rules</h2>
+    <ul>
+      <li>You get {SECONDS_PER_PROMPT} seconds per prompt. The timer starts when the prompt appears, and it keeps running if you leave the page.</li>
+      <li>Your first guess that's in the answer bank locks in and scores.</li>
+      <li>A guess that isn't in the bank doesn't count against you. Keep trying until one lands or time runs out.</li>
+      <li>If time runs out, that prompt stays blank and scores nothing. There's no skipping.</li>
+      <li>Everyone gets the same prompts on the same day. A perfect day is {MAX_SCORE} points.</li>
+    </ul>
+
+    <h2>Points</h2>
+    <ol class="ladder" aria-label="Points for each tier, from most common to rarest">
+      {
+        TIERS.map((t) => (
+          <li data-tier={t.level}>
+            <span class="swatch" aria-hidden="true" />
+            <span class="name">{t.name}</span>
+            <span class="pts">{t.points} points</span>
+          </li>
+        ))
+      }
+    </ol>
+    <p>
+      Your results draw the day as a log slice: prompt 1 is the ring at the center and prompt 7 sits under the bark, each colored by
+      its tier.
+    </p>
+
+    <h2>Spelling</h2>
+    <p>
+      You don't need to be exact. Capitals, punctuation and a leading “the” are ignored, “St.” matches “Saint”, and a typo or two is
+      fine on longer names. Many answers also take a short form, so “Hawthorne” counts for the Hawthorne Bridge.
+    </p>
+
+    <h2>Questions</h2>
+    <h3>Where do the answers come from?</h3>
+    <p>
+      Each prompt has a hand-built answer bank, and each answer's tier is a judgment call about how many people would think of
+      it. If a tier looks wrong, say so and it'll be moved.
+    </p>
+    <h3>My answer is right but it wasn't accepted.</h3>
+    <p>
+      It's probably missing from the bank. <a href="https://github.com/FammyFams/one-in-a-beaver/issues" rel="noopener">Tell us which
+      prompt and answer</a> and we'll add it.
+    </p>
+    <h3>Can I play past days?</h3>
+    <p>Not yet, but the <a href={url('archive/')}>archive</a> lists every past day with its full answer list.</p>
+    <h3>Do I need an account?</h3>
+    <p>No. Your streak and today's progress are saved in your browser on this device.</p>
+  </div>
+</Base>

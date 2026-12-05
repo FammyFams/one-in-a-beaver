@@ -1,0 +1,31 @@
+{
+  "id": "nicknames",
+  "prompt": "Name a nickname for Portland",
+  "status": "ready",
+  "strip": [],
+  "tiers": {
+    "tourist": [
+      "Rose City | City of Roses",
+      "Stumptown",
+      "PDX"
+    ],
+    "transplant": [
+      "Rip City",
+      "Bridgetown | Bridge City",
+      "Portlandia"
+    ],
+    "local": [
+      "Beervana",
+      "Puddletown",
+      "P-Town | P Town"
+    ],
+    "oldtimer": [
+      "Little Beirut",
+      "Soccer City USA | Soccer City"
+    ],
+    "beaver": [
+      "Rose City of the West",
+      "Stumpville"
+    ]
+  }
+}

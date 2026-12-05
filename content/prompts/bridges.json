@@ -1,0 +1,37 @@
+{
+  "id": "bridges",
+  "prompt": "Name a bridge in Portland",
+  "status": "ready",
+  "strip": ["bridge", "crossing"],
+  "tiers": {
+    "tourist": [
+      "Hawthorne Bridge",
+      "Burnside Bridge",
+      "St. Johns Bridge",
+      "Steel Bridge"
+    ],
+    "transplant": [
+      "Morrison Bridge",
+      "Broadway Bridge",
+      "Fremont Bridge",
+      "Tilikum Crossing | Tilikum Crossing, Bridge of the People | Bridge of the People"
+    ],
+    "local": [
+      "Sellwood Bridge",
+      "Marquam Bridge",
+      "Ross Island Bridge",
+      "Interstate Bridge | I-5 Bridge | Columbia River Interstate Bridge"
+    ],
+    "oldtimer": [
+      "Glenn L. Jackson Memorial Bridge | Glenn Jackson Bridge | I-205 Bridge",
+      "Vista Bridge | Vista Avenue Viaduct",
+      "Sauvie Island Bridge",
+      "Flanders Crossing | Flanders Street Bridge"
+    ],
+    "beaver": [
+      "Blumenauer Bridge | Earl Blumenauer Bicycle and Pedestrian Bridge",
+      "Gibbs Street Pedestrian Bridge | Gibbs Street Bridge",
+      "BNSF Railway Bridge 5.1 | Burlington Northern Railroad Bridge | BNSF Bridge | Railroad Bridge 5.1"
+    ]
+  }
+}

@@ -1,0 +1,394 @@
+/* Game screens. Left-aligned single column; the prompt is the trail sign. */
+
+.screen {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.day-title {
+  font-size: var(--step-4);
+  letter-spacing: -0.015em;
+}
+
+.intro .lede {
+  max-width: 34rem;
+}
+.rule {
+  color: var(--ink-soft);
+}
+.start {
+  margin-top: var(--space-2);
+}
+.streak-note {
+  color: var(--ink-soft);
+  font-size: var(--step--1);
+}
+
+/* ---------- Playing ---------- */
+
+.play-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.count {
+  color: var(--ink-soft);
+  font-size: var(--step--1);
+}
+.slice.mini {
+  width: 2.75rem;
+  height: 2.75rem;
+}
+.slice .ring.pending {
+  stroke: var(--sapwood);
+  stroke-opacity: 0.45;
+}
+
+.prompt {
+  font-size: var(--step-3);
+  letter-spacing: -0.01em;
+  min-height: 2.2em;
+}
+
+.timer {
+  display: grid;
+  grid-template-columns: 1fr 2.5ch;
+  align-items: center;
+  gap: var(--space-3);
+}
+.timer-track {
+  height: 0.625rem;
+  border-radius: 999px;
+  background: var(--sky);
+  box-shadow: inset 0 0 0 1px var(--line);
+  overflow: hidden;
+}
+.timer-fill {
+  height: 100%;
+  background: var(--teal);
+  transform-origin: left center;
+  animation-name: drain;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+.timer.low .timer-fill {
+  background: var(--cedar);
+}
+@keyframes drain {
+  from {
+    transform: scaleX(1);
+  }
+  to {
+    transform: scaleX(0);
+  }
+}
+.timer-secs {
+  font: 700 var(--step-1) / 1 var(--font-sign);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.timer.low .timer-secs {
+  color: var(--cedar);
+}
+
+.guess {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: var(--space-3);
+}
+.guess-input {
+  min-width: 0;
+  min-height: 3.5rem;
+  padding: 0 var(--space-4);
+  border: 2px solid var(--ink);
+  border-radius: var(--sign-radius);
+  background: #fbfcfa;
+  color: var(--ink);
+  font: 500 var(--step-1) / 1.2 var(--font-body);
+}
+/* The placeholder is the only visible hint (the label is visually hidden), so it needs 4.5:1. */
+.guess-input::placeholder {
+  color: #5f6d65;
+}
+.guess-input:focus-visible {
+  outline-offset: 2px;
+}
+.guess .button {
+  min-height: 3.5rem;
+}
+.guess.shake .guess-input {
+  animation: shake 360ms cubic-bezier(0.36, 0.07, 0.19, 0.97);
+  border-color: var(--alert);
+}
+@keyframes shake {
+  20%,
+  80% {
+    transform: translateX(-2px);
+  }
+  40% {
+    transform: translateX(4px);
+  }
+  60% {
+    transform: translateX(-4px);
+  }
+}
+
+.feedback {
+  min-height: 1.5em;
+  color: var(--alert);
+  font-weight: 600;
+  margin-top: calc(-1 * var(--space-3));
+}
+
+.misses-label {
+  font-size: var(--step--1);
+  color: var(--ink-soft);
+}
+.misses ul {
+  list-style: none;
+  padding: 0;
+  margin: var(--space-1) 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-3);
+  color: var(--ink-soft);
+}
+
+/* ---------- Between prompts ---------- */
+
+.verdict {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-2);
+  padding: var(--space-5);
+  border-radius: var(--sign-radius);
+  background: var(--sky);
+  border-left: 6px solid var(--tier-1);
+}
+.verdict[data-tier='2'] {
+  border-left-color: var(--tier-2);
+}
+.verdict[data-tier='3'] {
+  border-left-color: var(--tier-3);
+}
+.verdict[data-tier='4'] {
+  border-left-color: var(--tier-4);
+}
+.verdict[data-tier='5'] {
+  border-left-color: var(--tier-5);
+}
+.verdict[data-tier='0'] {
+  border-left-color: var(--line);
+}
+.verdict-answer {
+  font-size: var(--step-3);
+}
+.verdict-points {
+  font: 700 var(--step-1) / 1.2 var(--font-sign);
+}
+.verdict-typed,
+.rare-peek,
+.running,
+.hint {
+  color: var(--ink-soft);
+}
+.hint {
+  font-size: var(--step--1);
+  margin-top: calc(-1 * var(--space-3));
+}
+
+/* ---------- Results ---------- */
+
+.results-head {
+  display: grid;
+  grid-template-columns: minmax(7rem, 11rem) 1fr;
+  align-items: center;
+  gap: var(--space-5);
+}
+.slice.big {
+  width: 100%;
+  height: auto;
+}
+.score-total:focus {
+  outline: none;
+}
+.score-total:focus-visible {
+  outline: 3px solid var(--teal);
+  outline-offset: 2px;
+}
+.score-total {
+  font-size: var(--step-4);
+  letter-spacing: -0.015em;
+  font-variant-numeric: tabular-nums;
+}
+.score-sub,
+.score-best {
+  color: var(--ink-soft);
+}
+.score-best {
+  margin-top: var(--space-2);
+  font-weight: 600;
+}
+
+.share-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3) var(--space-4);
+}
+.share-status {
+  color: var(--ink-soft);
+  font-size: var(--step--1);
+}
+
+.tally {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+}
+.tally-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: var(--space-1) var(--space-4);
+  padding: var(--space-4) 0;
+  border-bottom: 1px solid var(--line);
+}
+.tally-prompt {
+  font-size: var(--step--1);
+  color: var(--ink-soft);
+}
+.tally-answer {
+  font: 700 var(--step-1) / 1.25 var(--font-sign);
+}
+.tally-answer .none {
+  color: var(--ink-soft);
+  font-weight: 600;
+}
+.tally-score {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+.tally-pts {
+  min-width: 3ch;
+  text-align: right;
+  font: 700 var(--step-1) / 1 var(--font-sign);
+  font-variant-numeric: tabular-nums;
+}
+.key {
+  grid-column: 1 / -1;
+}
+.key summary {
+  cursor: pointer;
+  color: var(--teal);
+  font-size: var(--step--1);
+  font-weight: 600;
+  width: fit-content;
+  padding: var(--space-1) 0;
+}
+.key .tier-group {
+  margin-top: var(--space-3);
+}
+.key ul {
+  font-size: var(--step--1);
+}
+mark {
+  background: var(--gold);
+  color: var(--ink);
+  padding: 0 0.2em;
+  border-radius: 3px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-3);
+  margin: 0;
+}
+.stats div {
+  display: grid;
+  gap: var(--space-1);
+}
+.stats dt {
+  font-size: var(--step--1);
+  color: var(--ink-soft);
+  order: 2;
+}
+.stats dd {
+  margin: 0;
+  font: 700 var(--step-2) / 1 var(--font-sign);
+  font-variant-numeric: tabular-nums;
+  order: 1;
+}
+
+.next-game {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+.clock {
+  /* Slab figures, matching the other scores. */
+  font-family: var(--font-sign);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.sponsor {
+  padding: var(--space-4) var(--space-5);
+  border: 1.5px dashed var(--line);
+  border-radius: var(--sign-radius);
+}
+.sponsor-label {
+  font-size: var(--step--1);
+  color: var(--ink-soft);
+}
+.sponsor-name {
+  font: 700 var(--step-1) / 1.3 var(--font-sign);
+}
+
+.ad {
+  min-height: 280px;
+}
+.ad-label {
+  font-size: 0.75rem;
+  color: var(--ink-soft);
+  margin-bottom: var(--space-1);
+}
+.adsbygoogle {
+  display: block;
+  min-height: 250px;
+}
+
+.archive-link {
+  font-size: var(--step--1);
+}
+
+@media (max-width: 30rem) {
+  .results-head {
+    grid-template-columns: 6.5rem 1fr;
+    gap: var(--space-4);
+  }
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: var(--space-4);
+  }
+  .site-head {
+    padding: var(--space-3) var(--space-4);
+  }
+  .board {
+    width: calc(100% - 2 * var(--space-3));
+    box-shadow: 4px 4px 0 var(--ink);
+  }
+  main {
+    padding: calc(var(--space-5) + 6px) var(--space-4) var(--space-5);
+  }
+  .site-foot {
+    padding-left: var(--space-4);
+    padding-right: var(--space-4);
+  }
+  .brand span {
+    font-size: var(--step-0);
+  }
+}

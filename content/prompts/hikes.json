@@ -1,0 +1,72 @@
+{
+  "id": "hikes",
+  "prompt": "Name a hike near Portland",
+  "status": "ready",
+  "strip": ["trail", "trailhead", "hike", "loop"],
+  "tiers": {
+    "tourist": [
+      "Multnomah Falls",
+      "Wildwood Trail | Wildwood",
+      "Forest Park"
+    ],
+    "transplant": [
+      "Angel's Rest",
+      "Dog Mountain",
+      "Eagle Creek Trail | Eagle Creek | Punchbowl Falls | Punch Bowl Falls",
+      "Beacon Rock",
+      "Trail of Ten Falls | Silver Falls | Silver Falls State Park",
+      "Latourell Falls"
+    ],
+    "local": [
+      "Lower Macleay Trail | Lower Macleay | Macleay Park | Balch Creek",
+      "Leif Erikson Drive | Leif Erikson",
+      "Ramona Falls",
+      "Mirror Lake",
+      "Saddle Mountain",
+      "Hamilton Mountain",
+      "Tryon Creek | Tryon Creek State Natural Area",
+      "Pittock Mansion",
+      "Wahkeena Falls | Wahkeena",
+      "Horsetail Falls | Ponytail Falls",
+      "Powell Butte",
+      "Cape Horn",
+      "Coyote Wall",
+      "Springwater Corridor | Springwater",
+      "Hoyt Arboretum"
+    ],
+    "oldtimer": [
+      "Larch Mountain",
+      "Triple Falls",
+      "Oneonta Gorge | Oneonta",
+      "Timberline Trail | Timberline",
+      "Pacific Crest Trail | PCT",
+      "Tom, Dick and Harry Mountain",
+      "Kings Mountain",
+      "Marquam Trail | Marquam",
+      "Devil's Rest",
+      "Elowah Falls",
+      "Bridal Veil Falls | Bridal Veil",
+      "Silver Star Mountain | Silver Star",
+      "Table Mountain",
+      "Mount Defiance",
+      "Wind Mountain",
+      "Elk Rock Island",
+      "Oxbow Regional Park | Oxbow Park | Oxbow"
+    ],
+    "beaver": [
+      "Starvation Ridge",
+      "Wauna Point",
+      "Nesmith Point",
+      "Munra Point",
+      "Wygant Trail | Wygant Peak | Wygant",
+      "Elk Mountain",
+      "Ruckel Ridge",
+      "Franklin Ridge",
+      "Mount Talbert",
+      "Cooper Mountain",
+      "Dry Creek Falls",
+      "Rooster Rock",
+      "Shepperd's Dell"
+    ]
+  }
+}
