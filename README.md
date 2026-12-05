@@ -71,8 +71,8 @@ One-time setup:
 
 1. **Cloudflare API token.** In Cloudflare: My Profile > API Tokens > Create Token > "Edit Cloudflare Workers". Limit it to your account and the `oneinabeaver.io` zone.
 2. **GitHub secrets.** In the repo: Settings > Secrets and variables > Actions > Secrets. Add `CLOUDFLARE_API_TOKEN`, plus `CLOUDFLARE_ACCOUNT_ID` (from the Cloudflare dashboard's account home).
-3. **Push to `main`.** The first deploy attaches `oneinabeaver.io` to the site. If the apex domain already has a DNS record, delete it first.
-4. **www.** Rules > Redirect Rules > template "Redirect from WWW to root". This needs a proxied `www` DNS record; an `AAAA` record pointing to `100::` works.
+3. **Push to `main`.** Every push now deploys. The first deploy (done 2026-12-04 from a PC with `npx wrangler deploy`) attached oneinabeaver.io and www.oneinabeaver.io.
+4. **www.** `wrangler.jsonc` already serves the site on www.oneinabeaver.io too, and every page names oneinabeaver.io as the official address. For a real redirect: in Rules > Redirect Rules, use the template "Redirect from WWW to root", then remove the www route from `wrangler.jsonc`.
 5. **Cloudflare security settings.** SSL/TLS: Full (strict) and Always Use HTTPS. DNS: turn on DNSSEC.
 
 To use GitHub Pages instead, add the repo variable `DEPLOY_TARGET=github-pages` and set Settings > Pages > Source to "GitHub Actions". Without the custom domain, also set `SITE_URL=https://fammyfams.github.io` and `BASE_PATH=/one-in-a-beaver`.

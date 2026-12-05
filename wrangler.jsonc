@@ -8,6 +8,10 @@
     "not_found_handling": "404-page",
     "html_handling": "auto-trailing-slash"
   },
-  // www.oneinabeaver.io should redirect here: add a Cloudflare redirect rule (see README).
-  "routes": [{ "pattern": "oneinabeaver.io", "custom_domain": true }]
+  // www serves the same site; every page has a canonical link to oneinabeaver.io.
+  // For a true redirect, add a Cloudflare redirect rule (see README) and remove the www route.
+  "routes": [
+    { "pattern": "oneinabeaver.io", "custom_domain": true },
+    { "pattern": "www.oneinabeaver.io", "custom_domain": true }
+  ]
 }
