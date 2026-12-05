@@ -35,7 +35,15 @@ jobs:
           node-version: lts/*
           cache: npm
 
-      - run: npm ci
+      - name: Install dependencies
+        run: |
+          node --version; npm --version
+          if ! npm ci > npm-ci.log 2>&1; then
+            cat npm-ci.log
+            echo "::error title=npm ci failed::$(grep -iE 'npm (error|err)' npm-ci.log | head -20 | tr '
+' ' ' | cut -c1-1500)"
+            exit 1
+          fi
       - run: npm test
       - run: npm run check
       - run: npm run build
